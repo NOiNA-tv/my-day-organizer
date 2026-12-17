@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-16T20:59:56.582Z",
+  "at": "2026-12-17T09:36:35.531Z",
   "ver": "v47",
   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
-  "standalone": true,
+  "standalone": false,
   "perm": "granted",
   "endpoint": "eQjm4F4sFv-ovtlR",
   "steps": [
